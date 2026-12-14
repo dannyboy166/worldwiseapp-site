@@ -86,10 +86,10 @@ body {
 }
 
 /* Cloud shape using pure CSS */
+/* Position comes from the utility class (always `absolute`), which also anchors the pseudo-elements. */
 .cloud {
   background: white;
   border-radius: 50%;
-  position: relative;
   opacity: 0.9;
 }
 
