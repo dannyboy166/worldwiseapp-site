@@ -10,14 +10,14 @@ const fredoka = Fredoka({
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://worldwiseapp.com.au"),
-  title: "WorldWise — Online learning for Australian schools",
+  title: "WorldWise — Coming soon to Australian schools",
   description:
-    "WorldWise is an online learning platform for schools: syllabus-linked questions with hints, help lessons, read-aloud and learning games. A product of SASCO Australia.",
+    "WorldWise is a new online learning platform for Australian schools, with syllabus-linked questions, hints, help lessons, read-aloud and learning games. Coming soon from SASCO Australia.",
   keywords: ["education", "learning", "schools", "syllabus", "quiz", "australia", "worldwise"],
   openGraph: {
-    title: "WorldWise — Online learning for Australian schools",
+    title: "WorldWise — Coming soon to Australian schools",
     description:
-      "Syllabus-linked questions with hints, help lessons, read-aloud and learning games.",
+      "A new online learning platform for Australian schools. Coming soon.",
     siteName: "WorldWise App",
     type: "website",
   },
