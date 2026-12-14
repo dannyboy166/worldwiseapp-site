@@ -22,7 +22,15 @@ const oldPaths = [
 
 const nextConfig: NextConfig = {
   async redirects() {
-    return oldPaths.map((source) => ({ source, destination: "/", permanent: true }));
+    return [
+      {
+        source: "/:path*",
+        has: [{ type: "host" as const, value: "www.worldwiseapp.com.au" }],
+        destination: "https://worldwiseapp.com.au/:path*",
+        permanent: true,
+      },
+      ...oldPaths.map((source) => ({ source, destination: "/", permanent: true })),
+    ];
   },
 };
 
