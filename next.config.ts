@@ -23,12 +23,15 @@ const oldPaths = [
 const nextConfig: NextConfig = {
   async redirects() {
     return [
-      {
-        source: "/:path*",
-        has: [{ type: "host" as const, value: "www.worldwiseapp.com.au" }],
-        destination: "https://worldwiseapp.com.au/:path*",
-        permanent: true,
-      },
+      // www and the other WorldWise domains all go to the main domain
+      ...["www.worldwiseapp.com.au", "worldwise.com.au", "www.worldwise.com.au", "worldwise.au", "www.worldwise.au"].map(
+        (host) => ({
+          source: "/:path*",
+          has: [{ type: "host" as const, value: host }],
+          destination: "https://worldwiseapp.com.au/:path*",
+          permanent: true,
+        }),
+      ),
       ...oldPaths.map((source) => ({ source, destination: "/", permanent: true })),
     ];
   },
