@@ -3,9 +3,7 @@ import { Cloud } from "@/components/Cloud";
 import { ComingSoonLottie } from "@/components/ComingSoonLottie";
 import { Socials } from "@/components/Socials";
 import { SiteFooter } from "@/components/SiteFooter";
-
-const interestHref =
-  "mailto:worldwise@sascoaustralia.com?subject=WorldWise%20for%20our%20school";
+import { InterestForm } from "@/components/InterestForm";
 
 const highlights = [
   { icon: "📚", text: "Questions linked to the NSW syllabus", tint: "bg-sky-light" },
@@ -76,12 +74,13 @@ export default function Home() {
           ))}
         </ul>
 
-        <a
-          href={interestHref}
-          className="mt-10 rounded-full bg-lime-dark px-8 py-4 text-lg font-semibold text-white shadow-lg shadow-lime/40 hover:bg-lime transition-colors"
-        >
-          Register your school&apos;s interest
-        </a>
+        <section id="register" className="mt-12 w-full max-w-2xl scroll-mt-6">
+          <h2 className="text-3xl font-bold text-gray-800">Interested for your school?</h2>
+          <p className="mt-2 mb-6 text-gray-600">
+            Leave your details and we&apos;ll let you know when WorldWise is ready.
+          </p>
+          <InterestForm />
+        </section>
 
         <div className="mt-10">
           <Socials />
