@@ -10,7 +10,7 @@ const interestHref =
 const highlights = [
   { icon: "📚", text: "Questions linked to the NSW syllabus", tint: "bg-sky-light" },
   { icon: "💡", text: "Hints, help lessons and read-aloud", tint: "bg-yellow-light" },
-  { icon: "🎮", text: "Learning games, right in the browser", tint: "bg-pink-light" },
+  { icon: "🧭", text: "Learning activities, right in the browser", tint: "bg-pink-light" },
 ];
 
 export default function Home() {
@@ -52,8 +52,12 @@ export default function Home() {
         </h1>
 
         <p className="mt-4 max-w-xl text-lg sm:text-xl text-gray-600 font-medium">
-          A new online learning platform for Australian schools, where students practise,
-          get help and play learning games, and teachers can see how everyone is going.
+          Online learning for Australian schools. Students practise, get help, and explore,
+          while teachers see how every student is progressing.
+        </p>
+        <p className="mt-3 max-w-lg text-base text-gray-500">
+          Students stay engaged with practice, on-demand help and learning activities, while
+          teachers get a clear picture of how the whole class is tracking.
         </p>
 
         <ComingSoonLottie />
