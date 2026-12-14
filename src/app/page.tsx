@@ -2,6 +2,7 @@ import Image from "next/image";
 import { Cloud } from "@/components/Cloud";
 import { ComingSoonLottie } from "@/components/ComingSoonLottie";
 import { Socials } from "@/components/Socials";
+import { SiteFooter } from "@/components/SiteFooter";
 
 export default function Home() {
   return (
@@ -78,15 +79,7 @@ export default function Home() {
         </div>
       </main>
 
-      {/* Contact email */}
-      <footer className="relative z-10 mt-auto pb-6">
-        <a
-          href="mailto:worldwise@sascoaustralia.com"
-          className="text-sm text-gray-400 hover:text-gray-600 transition-colors"
-        >
-          worldwise@sascoaustralia.com
-        </a>
-      </footer>
+      <SiteFooter />
     </div>
   );
 }

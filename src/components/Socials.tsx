@@ -41,7 +41,7 @@ export function Socials() {
 
       {/* X / Twitter */}
       <a
-        href="https://twitter.com/worldwise_app"
+        href="https://twitter.com/WorldwiseA"
         target="_blank"
         rel="noopener noreferrer"
         className="group"
